@@ -1,6 +1,6 @@
 # Beat the slime mould - entry
 
-entry.py: one deterministic recipe for every city (MST + people-density coverage target 0.76, detour stretch 1.45).
+entry.py: one deterministic recipe for every city (MST + people-density coverage target 0.76, detour stretch t_det 1.35, cut-off budget 0.015).
 
-Practice score 81.4, beaten 5/5 (berlin 53.5, madrid 74.2, seoul 66.5, vienna 81.4, warsaw 131.2).
+Practice score 79.5, beaten 5/5 (berlin 52.2, madrid 73.0, seoul 65.1, vienna 78.5, warsaw 128.6).
 score.json and preview.png from the kit out/ folder.
