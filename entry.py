@@ -42,7 +42,7 @@ def apsp(n, E, P):
     return shortest_path(W, directed=False)
 
 
-def core(P, t_det=1.25, cut_budget=0.015):
+def core(P, t_det=1.35, cut_budget=0.015):
     """MST over peaks, then cheapest chords until mean detour <= t_det and cut_off <= cut_budget."""
     n = len(P)
     iu = np.triu_indices(n, 1)
